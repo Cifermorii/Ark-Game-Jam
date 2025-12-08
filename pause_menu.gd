@@ -20,18 +20,17 @@ func testEsc():
 	elif Input.is_action_just_pressed("Escape") and get_tree().paused:
 		resume()
 		
-
-func _on_resume_pressed() -> void:
+func _on_resume_pressed():
 	resume()
 
 
-func _on_restart_pressed() -> void:
+func _on_restart_pressed():
 	resume()
 	get_tree().reload_current_scene()
 
 
-func _on_quit_pressed() -> void:
+func _on_quit_pressed():
 	get_tree().quit()
 
-func _unhandled_input(_delta):
+func _unhandled_input(delta):
 	testEsc()
