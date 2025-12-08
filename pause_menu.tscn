@@ -101,10 +101,6 @@ text = "Resume"
 layout_mode = 2
 text = "Restart"
 
-[node name="Settings" type="Button" parent="PanelContainer/VBoxContainer"]
-layout_mode = 2
-text = "Settings"
-
 [node name="Quit" type="Button" parent="PanelContainer/VBoxContainer"]
 layout_mode = 2
 text = "Quit"
