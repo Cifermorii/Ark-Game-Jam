@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3 uid="uid://cyaqm570kebk"]
+
+[ext_resource type="Script" uid="uid://cxuy0esxnr7yo" path="res://card_ui.gd" id="1_gf2xd"]
+
+[node name="Card Ui" type="CanvasLayer" groups=["card_ui"]]
+script = ExtResource("1_gf2xd")
+
+[node name="Panel" type="Panel" parent="."]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Card 1" type="Button" parent="Panel"]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Damage +5"
+
+[node name="Card 2" type="Button" parent="Panel"]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Speed +20"
+
+[node name="Card 3" type="Button" parent="Panel"]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Max HP +20"
